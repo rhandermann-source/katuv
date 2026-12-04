@@ -1,0 +1,148 @@
+export type HophalCard = {
+  id: string;
+  kind: "Perfect" | "Imperfect" | "Imperative" | "Infinitive";
+  he: string;
+  verb: string;
+  ref: string;
+  right: string;
+  wrong: string;
+};
+
+/** Short biblical lines whose verb is Hophal. English is the KJV clause. */
+export const HOPHAL_WEAK: HophalCard[] = [
+  {
+    id: "hw-p1",
+    kind: "Perfect",
+    he: "וְיוֹסֵף הוּרַד מִצְרָיְמָה",
+    verb: "הוּרַד",
+    ref: "Gen 39:1",
+    right: "And Joseph was brought down to Egypt.",
+    wrong: "And Joseph went down to Egypt.",
+  },
+  {
+    id: "hw-p2",
+    kind: "Perfect",
+    he: "הוּשַׁב כַּסְפִּי",
+    verb: "הוּשַׁב",
+    ref: "Gen 42:28",
+    right: "My money is restored.",
+    wrong: "His money is restored.",
+  },
+  {
+    id: "hw-p3",
+    kind: "Perfect",
+    he: "בִּרְכָתִי אֲשֶׁר הֻבָאת לָךְ",
+    verb: "הֻבָאת",
+    ref: "Gen 33:11",
+    right: "my blessing that is brought to thee",
+    wrong: "my blessing that I brought to thee",
+  },
+  {
+    id: "hw-p4",
+    kind: "Perfect",
+    he: "לֹא־הוּבָא אֶת־דָּמָהּ",
+    verb: "הוּבָא",
+    ref: "Lev 10:18",
+    right: "the blood of it was not brought in",
+    wrong: "the blood of it was not brought out",
+  },
+  {
+    id: "hw-p5",
+    kind: "Perfect",
+    he: "הָגְלָת יְהוּדָה כֻּלָּהּ",
+    verb: "הָגְלָת",
+    ref: "Jer 13:19",
+    right: "Judah shall be carried away captive all of it",
+    wrong: "Judah shall carry away captives, all of it",
+  },
+  {
+    id: "hw-i1",
+    kind: "Imperfect",
+    he: "מַכֵּה אִישׁ וָמֵת מוֹת יוּמָת",
+    verb: "יוּמָת",
+    ref: "Exod 21:12",
+    right: "He that smiteth a man, so that he die, shall be surely put to death.",
+    wrong: "He that smiteth a man, so that he die, shall surely die.",
+  },
+  {
+    id: "hw-i2",
+    kind: "Imperfect",
+    he: "וּמַכֵּה אָבִיו וְאִמּוֹ מוֹת יוּמָת",
+    verb: "יוּמָת",
+    ref: "Exod 21:15",
+    right: "he that smiteth his father, or his mother, shall be surely put to death.",
+    wrong: "he that smiteth his father, or his mother, shall surely put them to death.",
+  },
+  {
+    id: "hw-i3",
+    kind: "Imperfect",
+    he: "מוֹת־יוּמַת הַנֹּאֵף וְהַנֹּאָפֶת",
+    verb: "יוּמַת",
+    ref: "Lev 20:10",
+    right: "the adulterer and the adulteress shall surely be put to death.",
+    wrong: "the adulterer and the adulteress shall surely put others to death.",
+  },
+  {
+    id: "hw-i4",
+    kind: "Imperfect",
+    he: "מוֹת יוּמַת הָרֹצֵחַ",
+    verb: "יוּמַת",
+    ref: "Num 35:16",
+    right: "the murderer shall surely be put to death.",
+    wrong: "the murderer shall surely put him to death.",
+  },
+  {
+    id: "hw-i5",
+    kind: "Imperfect",
+    he: "וַיֻּגַּד לְאַבְרָהָם",
+    verb: "וַיֻּגַּד",
+    ref: "Gen 22:20",
+    right: "it was told Abraham",
+    wrong: "Abraham told it",
+  },
+  {
+    id: "hw-m1",
+    kind: "Imperative",
+    he: "רְדָה וְהָשְׁכְּבָה אֶת־עֲרֵלִים",
+    verb: "הָשְׁכְּבָה",
+    ref: "Ezek 32:19",
+    right: "go down, and be thou laid with the uncircumcised.",
+    wrong: "go down, and lay the uncircumcised.",
+  },
+  {
+    id: "hw-n1",
+    kind: "Infinitive",
+    he: "הֻגֵּד הֻגַּד לִי",
+    verb: "הֻגֵּד",
+    ref: "Ruth 2:11",
+    right: "It hath fully been shewed me",
+    wrong: "It hath fully been shewed him",
+  },
+  {
+    id: "hw-n2",
+    kind: "Infinitive",
+    he: "הֻגֵּד הֻגַּד לַעֲבָדֶיךָ",
+    verb: "הֻגֵּד",
+    ref: "Josh 9:24",
+    right: "it was certainly told thy servants",
+    wrong: "thy servants certainly told it",
+  },
+  {
+    id: "hw-n3",
+    kind: "Infinitive",
+    he: "יוֹם הֻלֶּדֶת אֶת־פַּרְעֹה",
+    verb: "הֻלֶּדֶת",
+    ref: "Gen 40:20",
+    right: "which was Pharaoh’s birthday",
+    wrong: "which was the butler’s birthday",
+  },
+  {
+    id: "hw-n4",
+    kind: "Infinitive",
+    he: "הוּסַד שְׁלֹמֹה לִבְנוֹת אֶת־בֵּית הָאֱלֹהִים",
+    verb: "הוּסַד",
+    ref: "2 Chr 3:3",
+    right: "wherein Solomon was instructed for the building of the house of God",
+    wrong: "wherein Solomon instructed them for the building of the house of God",
+  },
+];
