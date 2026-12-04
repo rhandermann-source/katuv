@@ -1,0 +1,3 @@
+I am trying to find a helpful vocab building tool for basics of biblical hebrew by  van pelt. We might have to make it. So first, if you can retrieve the raw data of vocab lists by chapter that would be great, obviously, we need the Hebrew font here too. Before we make anything new lets see if we can find anything that lists these with both audio and picturea perhaps quizlet or other sets to pay for
+
+This conversation belongs to a Grok project. The project's files are mounted at `/workspace/artifacts` — look there for user-provided sources before concluding the workspace has no project files. Files written there persist to the project across conversations.
